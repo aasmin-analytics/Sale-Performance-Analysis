@@ -38,7 +38,7 @@ The analysis helps understand:
 ## 📂 Project Files
 - Excel Analysis File https://github.com/aasmin-analytics/Sale-Performance-Analysis/blob/main/Excel%20performace%20Analysis.xlsx
 - Sales Dataset
-- Project Screenshots
+- Project Screenshots https://github.com/aasmin-analytics/Sale-Performance-Analysis/blob/main/Dashboard%20SS.png
 
 ## 📌 Conclusion
 This project demonstrates how Excel can be used to transform raw sales data into meaningful business insights. It helped strengthen my practical understanding of sales analysis, financial metrics, and data visualization.
