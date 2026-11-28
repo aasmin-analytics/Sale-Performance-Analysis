@@ -36,7 +36,7 @@ The analysis helps understand:
 - Opportunities to improve business performance.
 
 ## 📂 Project Files
-- Excel Analysis File
+- Excel Analysis File https://github.com/aasmin-analytics/Sale-Performance-Analysis/blob/main/Excel%20performace%20Analysis.xlsx
 - Sales Dataset
 - Project Screenshots
 
